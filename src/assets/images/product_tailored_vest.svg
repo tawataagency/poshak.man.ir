@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F0EA"/>
+  <ellipse cx="200" cy="346" rx="76" ry="11" fill="#E3D7CA"/>
+  <!-- Hanger -->
+  <path d="M200 54C200 47 205 42 211 42C216 42 220 46 220 51C220 56 214 61 200 67" stroke="#5A4636" stroke-width="4" stroke-linecap="round"/>
+  <path d="M142 102L200 68L258 102" stroke="#8C6D53" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tailored Vest -->
+  <path d="M150 96L128 112C136 144 136 172 126 196L134 312L192 296L200 314L208 296L266 312L274 196C264 172 264 144 272 112L250 96C236 90 222 86 200 86C178 86 164 90 150 96Z" fill="#E8DFD5" stroke="#5A4636" stroke-width="3" stroke-linejoin="round"/>
+  <!-- V-Neck Opening -->
+  <path d="M168 92L200 184L232 92" fill="#FBF8F5" stroke="#5A4636" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Dart Seams & Welt Pockets -->
+  <line x1="200" y1="184" x2="200" y2="306" stroke="#5A4636" stroke-width="2.2"/>
+  <path d="M162 178L156 286" stroke="#B7A696" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M238 178L244 286" stroke="#B7A696" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="146" y1="248" x2="178" y2="248" stroke="#5A4636" stroke-width="3" stroke-linecap="round"/>
+  <line x1="222" y1="248" x2="254" y2="248" stroke="#5A4636" stroke-width="3" stroke-linecap="round"/>
+  <!-- Horn Buttons -->
+  <circle cx="200" cy="204" r="4.5" fill="#4A382B"/>
+  <circle cx="200" cy="234" r="4.5" fill="#4A382B"/>
+  <circle cx="200" cy="264" r="4.5" fill="#4A382B"/>
+</svg>

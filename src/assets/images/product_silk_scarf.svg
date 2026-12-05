@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F0EA"/>
+  <ellipse cx="200" cy="346" rx="84" ry="12" fill="#E3D7CA"/>
+  <!-- Folded Silk Scarf -->
+  <path d="M116 96C152 82 248 82 284 96L298 308C262 322 138 322 102 308L116 96Z" fill="#FAF6F0" stroke="#7D5A40" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Contrast Minimal Border Frame -->
+  <path d="M132 112C162 100 238 100 268 112L280 292C248 304 152 304 120 292L132 112Z" fill="none" stroke="#8C6D53" stroke-width="5"/>
+  <!-- Soft Silk Drape Wave -->
+  <path d="M148 118C178 158 170 234 156 294" stroke="#DED2C5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M230 120C214 176 226 244 242 294" stroke="#DED2C5" stroke-width="3" stroke-linecap="round"/>
+  <!-- Minimalist Corner Accent -->
+  <circle cx="200" cy="204" r="24" stroke="#7D5A40" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="200" cy="204" r="6" fill="#7D5A40"/>
+</svg>

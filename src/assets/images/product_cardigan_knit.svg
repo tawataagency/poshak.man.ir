@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F0EA"/>
+  <ellipse cx="200" cy="346" rx="88" ry="11" fill="#E3D7CA"/>
+  <!-- Cardigan Body -->
+  <path d="M158 78L116 104L82 254L114 262L138 156V322H262V156L286 262L318 254L284 104L242 78L200 144L158 78Z" fill="#8B735E" stroke="#4D3D30" stroke-width="3" stroke-linejoin="round"/>
+  <!-- V-Neck Inner Placket -->
+  <path d="M158 78L200 144L242 78" stroke="#4D3D30" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="200" y1="144" x2="200" y2="322" stroke="#4D3D30" stroke-width="2.5"/>
+  <!-- Buttons -->
+  <circle cx="200" cy="172" r="4.5" fill="#F3ECE6" stroke="#4D3D30" stroke-width="1.5"/>
+  <circle cx="200" cy="206" r="4.5" fill="#F3ECE6" stroke="#4D3D30" stroke-width="1.5"/>
+  <circle cx="200" cy="240" r="4.5" fill="#F3ECE6" stroke="#4D3D30" stroke-width="1.5"/>
+  <circle cx="200" cy="274" r="4.5" fill="#F3ECE6" stroke="#4D3D30" stroke-width="1.5"/>
+  <!-- Patch Pockets -->
+  <rect x="148" y="236" width="38" height="42" rx="6" fill="#7D6652" stroke="#4D3D30" stroke-width="2"/>
+  <rect x="214" y="236" width="38" height="42" rx="6" fill="#7D6652" stroke="#4D3D30" stroke-width="2"/>
+  <!-- Ribbed Hem -->
+  <rect x="138" y="302" width="124" height="20" fill="#755F4B" stroke="#4D3D30" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F0EA"/>
+  <ellipse cx="200" cy="346" rx="88" ry="11" fill="#E3D7CA"/>
+  <!-- Cashmere Turtleneck Sweater -->
+  <path d="M168 62H232V98L282 114L316 254L282 262L260 158V318H140V158L118 262L84 254L118 114L168 98V62Z" fill="#EFE4D6" stroke="#7D5A40" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Ribbed Turtleneck Collar -->
+  <rect x="166" y="58" width="68" height="36" rx="8" fill="#E5D6C3" stroke="#7D5A40" stroke-width="2.5"/>
+  <line x1="180" y1="62" x2="180" y2="90" stroke="#B69F87" stroke-width="2"/>
+  <line x1="193" y1="62" x2="193" y2="90" stroke="#B69F87" stroke-width="2"/>
+  <line x1="207" y1="62" x2="207" y2="90" stroke="#B69F87" stroke-width="2"/>
+  <line x1="220" y1="62" x2="220" y2="90" stroke="#B69F87" stroke-width="2"/>
+  <!-- Ribbed Hem & Cuffs -->
+  <rect x="140" y="294" width="120" height="24" fill="#E5D6C3" stroke="#7D5A40" stroke-width="2.5"/>
+  <path d="M88 238L120 245L114 262L84 254Z" fill="#E5D6C3" stroke="#7D5A40" stroke-width="2"/>
+  <path d="M312 238L280 245L286 262L316 254Z" fill="#E5D6C3" stroke="#7D5A40" stroke-width="2"/>
+  <!-- Soft Knit Fold -->
+  <path d="M162 126C174 166 172 236 164 282" stroke="#CBB69F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M238 126C226 166 228 236 236 282" stroke="#CBB69F" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

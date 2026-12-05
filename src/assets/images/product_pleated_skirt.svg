@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F0EA"/>
+  <ellipse cx="200" cy="350" rx="96" ry="12" fill="#E3D7CA"/>
+  <!-- Waistband -->
+  <rect x="142" y="72" width="116" height="22" rx="4" fill="#4A3E36" stroke="#2D2520" stroke-width="2.5"/>
+  <!-- Pleated Midi Skirt -->
+  <path d="M142 94L96 322C132 332 268 332 304 322L258 94H142Z" fill="#635347" stroke="#2D2520" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Sharp Accordion Pleats -->
+  <path d="M156 94L124 326" stroke="#3D3129" stroke-width="2"/>
+  <path d="M170 94L150 328" stroke="#7A685B" stroke-width="2"/>
+  <path d="M185 94L175 329" stroke="#3D3129" stroke-width="2"/>
+  <path d="M200 94V330" stroke="#7A685B" stroke-width="2"/>
+  <path d="M215 94L225 329" stroke="#3D3129" stroke-width="2"/>
+  <path d="M230 94L250 328" stroke="#7A685B" stroke-width="2"/>
+  <path d="M244 94L276 326" stroke="#3D3129" stroke-width="2"/>
+  <!-- Subtle Waistband Stitch -->
+  <line x1="146" y1="83" x2="254" y2="83" stroke="#9E8978" stroke-width="1.5" stroke-dasharray="3 3"/>
+</svg>

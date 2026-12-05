@@ -1,0 +1,8 @@
+{
+  "name": "پوشاک من",
+  "description": "پیش‌نمایش فروشگاه اینترنتی پوشاک من — فروش آنلاین پوشاک زنانه با تمرکز بر استایل مینیمال و کلاسیک، لباس‌های شیک و ساده، پوشاک روزمره و استایل‌های رسمی و نیمه‌رسمی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
